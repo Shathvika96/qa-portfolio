@@ -29,7 +29,16 @@ Each section of this repository will be updated with hands-on projects as I prog
 Data-driven Python project demonstrating test data validation and basic automation logic.
 
 ### selenium-web-automation  
-Will include Selenium-based UI automation scenarios such as login testing and validation.
+
+Selenium-based UI automation project using Python, Selenium WebDriver, and pytest.
+
+Includes automated test scenarios for:
+- Successful user login
+- Product listing verification
+- Adding products to the shopping cart
+- Shopping cart content validation
+
+All three automated tests have been executed successfully.
 
 ### api-testing-postman  
 Will include API test collections covering CRUD operations and response validation.
