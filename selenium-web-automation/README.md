@@ -96,12 +96,10 @@ All three tests have passed individually.
 
 Full-suite execution should be performed before publishing the final test results.
 
-All Tests Passed
-Successful Login
-Products Displayed
-Shopping Cart Verification
-
-
+- All Tests Passed
+- Successful Login
+- Products Displayed
+- Shopping Cart Verification
 
 ## Future Improvements
 
