@@ -1,62 +1,70 @@
-# QA Automation Portfolio
+# QA Engineering Portfolio
 
-Shathvika Kamalanathan
+**Shathvika Kamalanathan**  
+Software Quality Assurance Engineer | Manual & Automation Testing
 
-This portfolio showcases my transition from manual QA to automation through structured learning and hands-on projects.
+## About Me
 
-I have 3 years of experience in manual QA, including test case design, defect tracking, regression testing, and working in Agile environments. I am now building automation skills through a structured QA Automation FastTrack roadmap.
+Software QA professional with nearly 3 years of experience in manual testing, test case design, defect management, regression testing and release validation across web, tablet and mobile applications.
 
----
+This portfolio demonstrates my practical QA skills through hands-on projects covering manual testing, API testing, Python test data validation and Selenium WebDriver automation.
 
-## Automation Focus
+## Technical Skills
 
-As part of this transition, I am developing practical skills in:
+- **Testing:** Manual, Functional, Regression, Smoke, API and UI Testing
+- **Test Management:** Test Case Design, Test Execution, Defect Reporting, Retesting
+- **Automation:** Python, Selenium WebDriver, PyTest
+- **API Testing:** Postman, REST APIs, JSON, JavaScript Assertions
+- **Tools:** JIRA, TestRail, Git, GitHub
+- **Programming:** Python, SQL, JavaScript
 
-- Python for test automation  
-- Selenium WebDriver for UI testing  
-- PyTest for structuring automated tests  
-- API testing using Postman  
-- SQL for data validation  
-- Git and GitHub for version control  
+## Portfolio Projects
 
-Each section of this repository will be updated with hands-on projects as I progress.
+### 1. Manual Testing Artifacts
 
----
+Practice documentation demonstrating manual testing techniques, test case design and defect reporting.
 
-## Repository Structure
 
-### python-test-data-reader  
-Data-driven Python project demonstrating test data validation and basic automation logic.
+### 2. API Testing with Postman
 
-### selenium-web-automation  
+Tested the RESTful Booker API using GET, POST, PUT, PATCH and DELETE methods.
 
-Selenium-based UI automation project using Python, Selenium WebDriver, and pytest.
+- Documented 15 positive and negative test scenarios.
+- Validated response status codes, response structures and data.
+- Used JavaScript assertions in Postman.
+- Practised authentication and dynamic environment variables.
 
-Includes automated test scenarios for:
-- Successful user login
-- Product listing verification
-- Adding products to the shopping cart
-- Shopping cart content validation
 
-All three automated tests have been executed successfully.
+### 3. Python Test Data Reader
 
-### api-testing-postman  
-Will include API test collections covering CRUD operations and response validation.
+Developed a Python script to read and validate login test data from CSV files.
 
-### sql-data-validation  
-Will include SQL queries and validation scenarios for backend data verification.
+- Validates required username, password and expected-result fields.
+- Identifies valid and invalid test data rows.
+- Reports validation errors with row numbers.
 
-### manual-testing-artifacts  
-Includes sample test cases and defect reports based on real testing experience.
 
----
+### 4. Selenium Web Automation
 
-## Current Focus
+Automated UI test scenarios on the SauceDemo practice application using Python, Selenium WebDriver and PyTest.
 
-- Building automation skills step by step  
-- Strengthening test design and validation logic  
-- Preparing for QA Automation roles  
+- Automated successful user login.
+- Verified product listing display.
+- Automated adding a product to the shopping cart.
 
----
 
-This repository will continue to evolve as I build and refine real-world automation projects.
+### 5. SQL Data Validation — In Progress
+
+Developing SQL skills for backend data verification and database testing.
+
+
+## Tools & Technologies
+
+Python | Selenium WebDriver | PyTest | Postman | REST APIs | JavaScript | SQL | JIRA | Git | GitHub
+
+## Current Learning Goals
+
+- Strengthening API testing and automation skills.
+- Improving Python and Selenium test automation.
+- Practising SQL queries for backend validation.
+- Building practical QA projects and test documentation.
