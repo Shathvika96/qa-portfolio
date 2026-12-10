@@ -24,6 +24,7 @@ This portfolio demonstrates my practical QA skills through hands-on projects cov
 
 Practice documentation demonstrating manual testing techniques, test case design and defect reporting.
 
+[View Project](manual-testing-artifacts/)
 
 ### 2. API Testing with Postman
 
@@ -34,6 +35,7 @@ Tested the RESTful Booker API using GET, POST, PUT, PATCH and DELETE methods.
 - Used JavaScript assertions in Postman.
 - Practised authentication and dynamic environment variables.
 
+[View Project](api-testing-postman/)
 
 ### 3. Python Test Data Reader
 
@@ -43,6 +45,7 @@ Developed a Python script to read and validate login test data from CSV files.
 - Identifies valid and invalid test data rows.
 - Reports validation errors with row numbers.
 
+[View Project](python-test-data-reader/)
 
 ### 4. Selenium Web Automation
 
@@ -52,11 +55,13 @@ Automated UI test scenarios on the SauceDemo practice application using Python, 
 - Verified product listing display.
 - Automated adding a product to the shopping cart.
 
+[View Project](selenium-web-automation/)
 
 ### 5. SQL Data Validation — In Progress
 
 Developing SQL skills for backend data verification and database testing.
 
+[View Project](sql-data-validation/)
 
 ## Tools & Technologies
 
