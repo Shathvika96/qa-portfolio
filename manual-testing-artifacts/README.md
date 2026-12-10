@@ -1,73 +1,38 @@
-# QA Automation Portfolio
+# Manual Testing Artifacts
 
-Shathvika Kamalanathan
+## Project Overview
 
-This portfolio showcases my transition from manual QA to automation through structured learning and hands-on projects.
+This project contains sample manual testing documentation created to demonstrate practical knowledge of software testing fundamentals, test case design, defect reporting and regression testing.
 
-I have 3 years of experience in manual QA, including test case design, defect tracking, regression testing, and working in Agile environments. I am now building automation skills through a structured QA Automation FastTrack roadmap.
+The scenarios are based on a sample user login application and are intended for portfolio demonstration and practice purposes.
 
----
+## Testing Scope
 
-## Quick Overview
+The sample testing scenarios cover:
 
-- 3 years of manual QA experience  
-- Strong foundation in test case design and defect reporting  
-- Transitioning into automation using Python and Selenium  
-- Includes test cases, bug reports, and regression test scope  
-- Expanding into API testing and SQL validation  
+- Valid and invalid login credentials
+- Empty field validation
+- Login error message verification
+- Defect identification and reporting
+- Regression testing scope
 
----
+## Project Documents
 
-## Automation Focus
+| Document | Description |
+|---|---|
+| [Test Cases](test_cases_sample.md) | Sample login test cases with preconditions, test data, steps and expected results. |
+| [Bug Report](bug_report_sample.md) | Sample defect report documenting a login validation issue. |
+| [Regression Test Scope](regression-test-scope.md) | Defines the login functionality and scenarios included in regression testing. |
 
-As part of this transition, I am developing practical skills in:
+## Testing Techniques Demonstrated
 
-- Python for test automation  
-- Selenium WebDriver for UI testing  
-- PyTest for structuring automated tests  
-- API testing using Postman  
-- SQL for data validation  
-- Git and GitHub for version control  
+- Positive and negative testing
+- Functional testing
+- Test case design
+- Defect documentation
+- Expected versus actual result analysis
+- Regression testing
 
----
+## Purpose
 
-## Repository Structure
-
-### python-test-data-reader  
-Data-driven Python project demonstrating test data validation and basic automation logic.
-
-### selenium-web-automation  
-Will include Selenium-based UI automation scenarios such as login testing and validation.
-
-### api-testing-postman  
-Will include API test collections covering CRUD operations and response validation.
-
-### sql-data-validation  
-Will include SQL queries and validation scenarios for backend data verification.
-
-### manual-testing-artifacts  
-Includes test cases, bug reports, and regression test scope demonstrating QA fundamentals.
-
----
-
-## Where to Start
-
-If you are reviewing this portfolio, you can start with:
-
-- manual-testing-artifacts/test_cases_sample.md  
-- manual-testing-artifacts/bug_report_sample.md  
-- python-test-data-reader/  
-
-These sections demonstrate my core QA skills and transition into automation.
-
----
-
-## Current Focus
-
-- Building automation skills step by step  
-- Strengthening test design and validation logic  
-- Preparing for QA Automation roles  
-
----
-
-This repository will continue to evolve as I build and refine real-world automation projects.
+This project demonstrates my understanding of manual QA documentation practices and my ability to structure test scenarios, document defects and define regression testing scope.
