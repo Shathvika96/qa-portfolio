@@ -57,9 +57,14 @@ Automated UI test scenarios on the SauceDemo practice application using Python, 
 
 [View Project](selenium-web-automation/)
 
-### 5. SQL Data Validation — In Progress
+### 5. SQL Data Validation
 
-Developing SQL skills for backend data verification and database testing.
+Practised SQL query writing using sample Customers and Orders table structures.
+
+- Practised SELECT and WHERE statements for data retrieval and filtering.
+- Used aggregate functions including COUNT, SUM, AVG, MIN and MAX.
+- Practised GROUP BY and HAVING for grouped data analysis.
+- Used INNER JOIN and LEFT JOIN to retrieve related records.
 
 [View Project](sql-data-validation/)
 
