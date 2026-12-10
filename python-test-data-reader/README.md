@@ -56,7 +56,4 @@ Errors found:
 ##output
 ![Sample Output](Results.png)
 
-##Author
-Shathvika K
-
 
