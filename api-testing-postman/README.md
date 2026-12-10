@@ -244,7 +244,3 @@ API responses and availability may vary because the service is publicly accessib
 
 The project demonstrates practical API testing skills and does not represent professional testing experience at the API provider.
 
----
-
-**Author:** QA Portfolio Project  
-**Focus:** Manual QA | API Testing | Postman | Test Automation Fundamentals
